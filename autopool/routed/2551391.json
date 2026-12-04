@@ -1,0 +1,28 @@
+{
+ "aid": 2551391,
+ "outcome": "wake",
+ "routeReason": "no-literal-match",
+ "routeDetail": "公开摘要为线索式描述（未字面点名已知公司），需唤醒层公开信源取证；字面点名 0 只 ≤ 声称 8 只（创业板3/主板4/科创板1），其余未字面点名不予补名",
+ "column": "研选•行业数据",
+ "title": "【研选•行业数据】鸿蒙生态物联网设备规模突破14.8亿，这些公司是OpenHarmony项目群A类捐赠人",
+ "pub": "2026-12-03 09:06",
+ "period": "2026-12-03",
+ "snippet": "鸿蒙生态物联网设备规模突破14.8亿，用户数、开发者数、应用数三大要素跨越梅特卡夫拐点，华为授予“鸿蒙生态团队”集体大功连。这些公司是OpenHarmony项目群A类捐赠人。",
+ "related_stock": [
+  {
+   "market": "创业板",
+   "count": 3
+  },
+  {
+   "market": "主板",
+   "count": 4
+  },
+  {
+   "market": "科创板",
+   "count": 1
+  }
+ ],
+ "beans": 380,
+ "url": "https://www.cls.cn/detail/2551391",
+ "processedAt": "2026-12-04 16:24:12"
+}
