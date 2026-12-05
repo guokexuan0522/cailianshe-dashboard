@@ -1,11 +1,13 @@
 {
- "lastScanAt": "2026-12-05 16:50:57",
+ "lastScanAt": "2026-12-06 01:48:14",
  "ok": true,
- "new": 0,
- "skipped": 0,
+ "new": 1,
+ "skipped": 2,
  "failed": 0,
- "source": "",
- "note": "cls.cn 各栏目无新文章（已全部收录）",
- "newTitles": [],
+ "source": "cls.cn",
+ "note": "",
+ "newTitles": [
+  "【风口专家会议】国产半导体产业链能否提速？特邀行业专家全面解读AI半导体所需设备、材料"
+ ],
  "failedList": []
 }
