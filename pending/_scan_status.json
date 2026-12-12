@@ -1,13 +1,11 @@
 {
- "lastScanAt": "2026-12-12 13:17:38",
+ "lastScanAt": "2026-12-13 04:58:13",
  "ok": true,
- "new": 1,
- "skipped": 0,
+ "new": 0,
+ "skipped": 2,
  "failed": 0,
  "source": "cls.cn",
  "note": "",
- "newTitles": [
-  "【九点特供】中央经济工作会议要求整体优化扩大内需政策，并加快培育银发经济等消费增长点"
- ],
+ "newTitles": [],
  "failedList": []
 }
