@@ -1,11 +1,13 @@
 {
- "lastScanAt": "2026-12-20 11:54:50",
+ "lastScanAt": "2026-12-20 17:58:09",
  "ok": true,
- "new": 0,
- "skipped": 1,
+ "new": 1,
+ "skipped": 4,
  "failed": 0,
  "source": "cls.cn",
  "note": "",
- "newTitles": [],
+ "newTitles": [
+  "【财联社早知道】特斯拉正为Optimus人形机器人进行数据训练，机构称全球人形机器人产业正持续加速发展，这家公司减速机产品在人形机器人、机器狗、外骨骼、灵巧手等领域均成功应用"
+ ],
  "failedList": []
 }
