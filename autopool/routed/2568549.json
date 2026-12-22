@@ -1,0 +1,20 @@
+{
+ "aid": 2568549,
+ "outcome": "wake",
+ "routeReason": "no-literal-match",
+ "routeDetail": "公开摘要为线索式描述（未字面点名已知公司），需唤醒层公开信源取证；字面点名 0 只 ≤ 声称 1 只（主板1），其余未字面点名不予补名",
+ "column": "盘中宝",
+ "title": "【盘中宝】特斯拉新产品获FCC认证",
+ "pub": "2026-12-22 10:42",
+ "period": "2026-12-22",
+ "snippet": "特斯拉新产品获FCC认证，这家企业两款产品代号出现在认证标签上。",
+ "related_stock": [
+  {
+   "market": "主板",
+   "count": 1
+  }
+ ],
+ "beans": 280,
+ "url": "https://www.cls.cn/detail/2568549",
+ "processedAt": "2026-12-22 22:57:44"
+}
