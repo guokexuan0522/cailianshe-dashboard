@@ -1,11 +1,13 @@
 {
- "lastScanAt": "2026-12-27 10:45:01",
+ "lastScanAt": "2026-12-27 17:53:47",
  "ok": true,
- "new": 0,
- "skipped": 0,
+ "new": 1,
+ "skipped": 4,
  "failed": 0,
- "source": "",
- "note": "cls.cn 各栏目无新文章（已全部收录）",
- "newTitles": [],
+ "source": "cls.cn",
+ "note": "",
+ "newTitles": [
+  "【财联社早知道】近期网络攻击席卷全球！机构称AI驱动下网络安全市场持续扩容，这家公司提供下一代防火墙AF、数据安全、安全SaaS及安全GPT等系列产品；2026年我国人形机器人出货量占全球九成以上"
+ ],
  "failedList": []
 }
